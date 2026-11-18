@@ -1,0 +1,767 @@
+# Copyright (C) 2026 Mihai Calin Simion
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMCstylus DB Utils 1.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smcstylus-db-utils\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-22T07:14:56+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: smcstylus-db-utils\n"
+
+#. Plugin Name of the plugin
+#: smcstylus-db-utils.php
+#: includes/Plugin.php:204
+msgid "SMCstylus DB Utils"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: smcstylus-db-utils.php
+msgid "https://github.com/smcstylus/wp-plugin-db-utils"
+msgstr ""
+
+#. Description of the plugin
+#: smcstylus-db-utils.php
+msgid "Database maintenance for WordPress: clean revisions, trashed posts, spam, transients and orphaned data, optimize and repair tables, schedule the cleanup, download a SQL backup, review cron jobs and run read-only SQL queries. Supports MyISAM and InnoDB; compatible with WooCommerce and WPML."
+msgstr ""
+
+#. Author of the plugin
+#: smcstylus-db-utils.php
+msgid "Mihai Calin Simion"
+msgstr ""
+
+#. Author URI of the plugin
+#: smcstylus-db-utils.php
+msgid "https://smcstylus.com"
+msgstr ""
+
+#: includes/Admin/Menu.php:32
+#: includes/Admin/Pages/Backup.php:50
+#: includes/Admin/Pages/Backup.php:183
+#: includes/Admin/Pages/Cleanup.php:83
+#: includes/Admin/Pages/CronJobs.php:43
+#: includes/Admin/Pages/Dashboard.php:34
+#: includes/Admin/Pages/Orphaned.php:150
+#: includes/Admin/Pages/Settings.php:50
+#: includes/Admin/Pages/SQLConsole.php:191
+#: includes/Admin/Pages/Tables.php:66
+#: includes/Admin/Pages/Transients.php:70
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:66
+msgid "SMCstylus DB Utils - Backup"
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:73
+msgid "Download a database backup"
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:77
+msgid "Exports every table of this site (names starting with the table prefix) as one SQL file. The file is streamed to your browser; nothing is stored on the server."
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:80
+msgid "The backup contains all site data, including user accounts, e-mail addresses and password hashes. Keep it private."
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:91
+msgid "Compress with gzip (.sql.gz)"
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:97
+msgid "Download backup"
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:105
+msgid "Tables that will be exported"
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:112
+#: includes/Admin/Pages/Tables.php:138
+msgid "Table Name"
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:113
+#: includes/Admin/Pages/Tables.php:140
+msgid "Rows"
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:114
+#: includes/Admin/Pages/Tables.php:141
+msgid "Size"
+msgstr ""
+
+#. translators: %d: number of tables.
+#: includes/Admin/Pages/Backup.php:135
+#, php-format
+msgid "%d table"
+msgid_plural "%d tables"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Pages/Backup.php:145
+msgid "Row counts of InnoDB tables are estimates."
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:152
+msgid "Restoring"
+msgstr ""
+
+#: includes/Admin/Pages/Backup.php:156
+msgid "There is no restore button on purpose. Restore the file with the command line or phpMyAdmin:"
+msgstr ""
+
+#. translators: %s: database table prefix
+#: includes/Admin/Pages/Backup.php:164
+#, php-format
+msgid "Table prefix of this site: %s. The file drops and recreates these tables, so restore it into the same database or into an empty one."
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:59
+msgid "Please select at least one cleanup task."
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:60
+#: includes/Admin/Pages/Orphaned.php:52
+#: includes/Admin/Pages/Tables.php:53
+#: includes/Admin/Pages/Transients.php:53
+msgid "AJAX request failed. Please try again."
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:61
+msgid "Trashed posts and drafts will be permanently deleted. This cannot be undone. Continue?"
+msgstr ""
+
+#. translators: %d: number of items.
+#: includes/Admin/Pages/Cleanup.php:64
+#: includes/Admin/Pages/Cleanup.php:113
+#, php-format
+msgid "Post Revisions (%d)"
+msgstr ""
+
+#. translators: %d: number of items.
+#: includes/Admin/Pages/Cleanup.php:66
+#: includes/Admin/Pages/Cleanup.php:115
+#, php-format
+msgid "Trashed Posts (%d)"
+msgstr ""
+
+#. translators: %d: number of items.
+#: includes/Admin/Pages/Cleanup.php:68
+#: includes/Admin/Pages/Cleanup.php:117
+#, php-format
+msgid "Drafts (%d)"
+msgstr ""
+
+#. translators: %d: number of items.
+#: includes/Admin/Pages/Cleanup.php:70
+#: includes/Admin/Pages/Cleanup.php:119
+#, php-format
+msgid "Spam Comments (%d)"
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:91
+msgid "SMCstylus DB Utils - Cleanup"
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:100
+msgid "Clean Up Your Database"
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:104
+msgid "Select the items you want to clean up from your database."
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:137
+msgid "Run Cleanup"
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:142
+msgid "Cleaning unnecessary data can improve performance. Trashed posts and drafts are deleted permanently and you will be asked to confirm. Take a backup first."
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:178
+msgid "No cleanup tasks selected."
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:183
+msgid "Unknown cleanup task."
+msgstr ""
+
+#: includes/Admin/Pages/Cleanup.php:190
+msgid "Confirmation is required to delete trashed posts or drafts."
+msgstr ""
+
+#. translators: %d: number of items deleted.
+#: includes/Admin/Pages/Cleanup.php:218
+#, php-format
+msgid "Deleted %d revisions."
+msgstr ""
+
+#. translators: %d: number of items deleted.
+#: includes/Admin/Pages/Cleanup.php:220
+#, php-format
+msgid "Deleted %d trashed posts."
+msgstr ""
+
+#. translators: %d: number of items deleted.
+#: includes/Admin/Pages/Cleanup.php:222
+#, php-format
+msgid "Deleted %d drafts."
+msgstr ""
+
+#. translators: %d: number of items deleted.
+#: includes/Admin/Pages/Cleanup.php:224
+#, php-format
+msgid "Deleted %d spam comments."
+msgstr ""
+
+#. translators: %d: number of items that are still left
+#: includes/Admin/Pages/Cleanup.php:231
+#, php-format
+msgid "%d remaining, run the cleanup again to continue."
+msgstr ""
+
+#. translators: %d: number of cron hooks.
+#: includes/Admin/Pages/CronJobs.php:68
+#, php-format
+msgid "Removed %d selected cron hook(s)."
+msgstr ""
+
+#: includes/Admin/Pages/CronJobs.php:70
+msgid "No cron hooks selected."
+msgstr ""
+
+#: includes/Admin/Pages/CronJobs.php:89
+msgid "SMCstylus DB Utils - Cron Jobs"
+msgstr ""
+
+#: includes/Admin/Pages/CronJobs.php:102
+msgid "Scheduled Cron Events"
+msgstr ""
+
+#: includes/Admin/Pages/CronJobs.php:105
+msgid "These are the scheduled cron hooks currently registered on your site."
+msgstr ""
+
+#: includes/Admin/Pages/CronJobs.php:115
+#: includes/Admin/Pages/Tables.php:137
+msgid "Select"
+msgstr ""
+
+#: includes/Admin/Pages/CronJobs.php:116
+msgid "Hook Name"
+msgstr ""
+
+#: includes/Admin/Pages/CronJobs.php:117
+msgid "Next Runs"
+msgstr ""
+
+#: includes/Admin/Pages/CronJobs.php:137
+msgid "Remove Selected Cron Jobs"
+msgstr ""
+
+#: includes/Admin/Pages/CronJobs.php:141
+msgid "No cron events found."
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:55
+msgid "SMCstylus DB Utils – Dashboard"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:65
+msgid "PLUGIN NOTICE"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:68
+msgid "You are using SMCstylus DB Utils version"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:70
+msgid "Check for updates to get the latest improvements and security fixes."
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:74
+msgid "Check Updates"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:85
+msgid "Database Status"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:89
+msgid "Total Tables:"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:93
+msgid "Total Size:"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:97
+msgid "View Tables"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:107
+msgid "Quick Maintenance"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:110
+msgid "Perform quick maintenance tasks on your database:"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:113
+#: includes/Plugin.php:216
+#: includes/Plugin.php:217
+msgid "Cleanup"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:116
+msgid "Optimize/Repair Tables"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:119
+msgid "Backup Database"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:130
+msgid "Scheduled Tasks"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:134
+msgid "Manage and review your automated maintenance schedules."
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:137
+msgid "Go to Settings"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:147
+msgid "About this Plugin"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:151
+msgid "SMCstylus DB Utils helps you maintain, clean, and optimize your WordPress database. Remove orphaned data, manage transients, repair and optimize tables, schedule regular maintenance, and back up your database."
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:155
+msgid "Author:"
+msgstr ""
+
+#: includes/Admin/Pages/Dashboard.php:161
+msgid "View Documentation"
+msgstr ""
+
+#: includes/Admin/Pages/Orphaned.php:51
+#: includes/Admin/Pages/Orphaned.php:168
+msgid "Loading orphaned data..."
+msgstr ""
+
+#. translators: 1: number of postmeta rows, 2: number of usermeta rows
+#: includes/Admin/Pages/Orphaned.php:54
+#, php-format
+msgid "Permanently delete %1$s orphaned postmeta and %2$s orphaned usermeta rows? Take a backup first. This cannot be undone."
+msgstr ""
+
+#: includes/Admin/Pages/Orphaned.php:156
+msgid "SMCstylus DB Utils - Orphaned Data"
+msgstr ""
+
+#: includes/Admin/Pages/Orphaned.php:166
+msgid "Loading..."
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:71
+msgid "SMCstylus DB Utils - Settings"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:92
+msgid "General Scheduling Settings"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:101
+msgid "Enable automatic maintenance tasks"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:107
+msgid "Schedule Frequency"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:111
+msgid "Daily"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:114
+msgid "Weekly"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:117
+msgid "Monthly"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:124
+msgid "Time of Day (HH:MM)"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:128
+msgid "Time of day (site time zone) of the first run; later runs repeat at the chosen frequency. Orphaned data is never cleaned automatically."
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:134
+msgid "Tasks to Run Automatically"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:139
+#: includes/Admin/Pages/Transients.php:128
+msgid "Remove Expired Transients"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:146
+msgid "Clean Post Revisions"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:153
+msgid "Clean Trashed Posts"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:160
+msgid "Optimize Database Tables"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:166
+msgid "Save Settings"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:175
+msgid "Plugin Information"
+msgstr ""
+
+#. translators: %s: plugin version.
+#: includes/Admin/Pages/Settings.php:182
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:185
+msgid "This plugin helps you clean, optimize and maintain your WordPress database with ease."
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:187
+msgid "Visit Author Page"
+msgstr ""
+
+#. translators: %s: reason reported by WordPress
+#: includes/Admin/Pages/Settings.php:255
+#, php-format
+msgid "Settings were saved, but the maintenance task could not be scheduled: %s"
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:262
+msgid "Settings saved successfully."
+msgstr ""
+
+#: includes/Admin/Pages/Settings.php:300
+msgid "unknown error"
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:68
+msgid "No query provided."
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:75
+msgid "Only one statement is allowed, without a semicolon inside it."
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:83
+msgid "Comments are only allowed before the statement."
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:90
+msgid "Only SELECT, SHOW, DESCRIBE, and EXPLAIN statements are allowed for security reasons."
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:99
+msgid "This query uses a construct that is not allowed in the read-only console."
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:123
+#: includes/Admin/Pages/SQLConsole.php:139
+msgid "This database server cannot run read-only transactions, so the console is disabled."
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:216
+msgid "Query executed successfully."
+msgstr ""
+
+#. translators: %d: maximum number of rows
+#: includes/Admin/Pages/SQLConsole.php:222
+#, php-format
+msgid "Query executed successfully. Only the first %d rows are shown."
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:235
+msgid "SMCstylus DB Utils - SQL Console"
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:248
+msgid "Execute Custom SQL Queries"
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:251
+msgid "You can run read-only queries here: one statement, only SELECT, SHOW, DESCRIBE, and EXPLAIN, at most 500 rows are shown."
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:256
+msgid "SQL Query"
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:260
+msgid "Run Query"
+msgstr ""
+
+#: includes/Admin/Pages/SQLConsole.php:287
+msgid "Query ran successfully but returned no results."
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:52
+#: includes/Admin/Pages/Transients.php:52
+msgid "Processing... Please wait."
+msgstr ""
+
+#. translators: 1: action (optimize or repair), 2: number of tables.
+#: includes/Admin/Pages/Tables.php:89
+#, php-format
+msgid "Action \"%1$s\" completed on %2$d table(s)."
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:91
+msgid "No tables selected or invalid action."
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:109
+msgid "SMCstylus DB Utils - Tables"
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:125
+#: includes/Plugin.php:227
+msgid "Optimize / Repair Database Tables"
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:128
+msgid "Below you can see all the tables of this site (names starting with the table prefix), their engines, sizes, and overhead. Use Optimize to reclaim wasted space or Repair for MyISAM tables if corrupted."
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:139
+msgid "Engine"
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:142
+msgid "Overhead"
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:143
+msgid "Actions"
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:175
+#: includes/Admin/Pages/Tables.php:201
+msgid "Optimize"
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:185
+#: includes/Admin/Pages/Tables.php:202
+msgid "Repair"
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:198
+msgid "Select Action"
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:200
+msgid "Choose..."
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:207
+msgid "Run Action"
+msgstr ""
+
+#: includes/Admin/Pages/Tables.php:212
+msgid "Optimize reclaims wasted space (overhead). Repair fixes corrupted MyISAM tables. InnoDB tables usually do not need repair but can be optimized."
+msgstr ""
+
+#: includes/Admin/Pages/TablesAjax.php:50
+msgid "Missing table parameter."
+msgstr ""
+
+#: includes/Admin/Pages/TablesAjax.php:55
+msgid "Unknown table."
+msgstr ""
+
+#: includes/Admin/Pages/TablesAjax.php:73
+msgid "Database error during REPAIR."
+msgstr ""
+
+#: includes/Admin/Pages/TablesAjax.php:74
+msgid "Database error during OPTIMIZE."
+msgstr ""
+
+#. translators: 1: action (optimize or repair), 2: table name.
+#: includes/Admin/Pages/TablesAjax.php:82
+#, php-format
+msgid "Action \"%1$s\" completed on table \"%2$s\"."
+msgstr ""
+
+#: includes/Admin/Pages/TablesAjax.php:111
+msgid "Table not found."
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:54
+msgid "Delete all expired transients?"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:55
+msgid "Delete selected active transients?"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:56
+msgid "Delete ALL transients?"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:80
+msgid "SMCstylus DB Utils - Transients"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:89
+msgid "Manage Transients"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:93
+msgid "Transients are cached options stored in the database. Removing expired transients is safe. Removing all will force regeneration of cache data."
+msgstr ""
+
+#. translators: 1: number of transients, 2: number of expired transients.
+#: includes/Admin/Pages/Transients.php:99
+#, php-format
+msgid "Total transients in database: %1$d (Expired: %2$d)"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:109
+msgid "Expired Only"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:114
+msgid "Active Transients"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:119
+msgid "Remove All"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:131
+#: includes/Admin/Pages/Transients.php:143
+msgid "Load More"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:134
+msgid "Remove Expired"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:140
+msgid "Remove Active Transients"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:146
+msgid "Remove Selected Active"
+msgstr ""
+
+#: includes/Admin/Pages/Transients.php:152
+#: includes/Admin/Pages/Transients.php:154
+msgid "Remove All Transients"
+msgstr ""
+
+#. translators: 1: deleted count, 2: remaining count
+#: includes/Admin/Pages/TransientsAjax.php:141
+#, php-format
+msgid "Deleted %1$d expired transients, %2$d remaining. Run it again to continue."
+msgstr ""
+
+#. translators: %d: number of transients deleted.
+#: includes/Admin/Pages/TransientsAjax.php:147
+#, php-format
+msgid "Deleted %d expired transients."
+msgstr ""
+
+#: includes/Admin/Pages/TransientsAjax.php:164
+msgid "No items selected."
+msgstr ""
+
+#. translators: %d: number of transients deleted.
+#: includes/Admin/Pages/TransientsAjax.php:191
+#, php-format
+msgid "Deleted %d active transients."
+msgstr ""
+
+#. translators: %d: number of transients deleted.
+#: includes/Admin/Pages/TransientsAjax.php:212
+#, php-format
+msgid "Deleted %d transients."
+msgstr ""
+
+#: includes/Plugin.php:112
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/Plugin.php:116
+msgid "Invalid security token."
+msgstr ""
+
+#: includes/Plugin.php:129
+msgid "Once every 30 days"
+msgstr ""
+
+#: includes/Plugin.php:205
+msgid "SMC DB Utils"
+msgstr ""
+
+#: includes/Plugin.php:228
+msgid "Optimize/Repair DB"
+msgstr ""
+
+#: includes/Plugin.php:238
+#: includes/Plugin.php:239
+msgid "Orphaned Data"
+msgstr ""
+
+#: includes/Plugin.php:249
+#: includes/Plugin.php:250
+msgid "Transients"
+msgstr ""
+
+#: includes/Plugin.php:260
+#: includes/Plugin.php:261
+msgid "Scheduled Cron Jobs"
+msgstr ""
+
+#: includes/Plugin.php:271
+#: includes/Plugin.php:272
+msgid "SQL Console"
+msgstr ""
+
+#: includes/Plugin.php:282
+#: includes/Plugin.php:283
+msgid "Backup"
+msgstr ""
+
+#: includes/Plugin.php:293
+#: includes/Plugin.php:294
+msgid "Settings"
+msgstr ""
+
+#: smcstylus-db-utils.php:34
+msgid "SMCstylus DB Utils requires PHP 7.3 or higher."
+msgstr ""

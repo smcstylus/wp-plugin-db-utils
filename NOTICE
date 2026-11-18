@@ -1,0 +1,11 @@
+SMCstylus DB Utils
+Copyright (c) 2026 Mihai Calin Simion (SMCstylus, https://smcstylus.com), GPL-2.0-or-later licence, see LICENSE.
+
+This plugin bundles the following third-party software:
+
+assets/css/bootstrap.min.css
+assets/js/bootstrap.bundle.min.js
+  Bootstrap v5.0.2, https://getbootstrap.com/
+  Copyright 2011-2021 The Bootstrap Authors, Copyright 2011-2021 Twitter, Inc.
+  Licensed under the MIT licence: https://github.com/twbs/bootstrap/blob/main/LICENSE
+  (the bundle also contains Popper, https://popper.js.org/, MIT licence)

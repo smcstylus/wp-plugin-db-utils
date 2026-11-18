@@ -1,0 +1,24 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated files
+node_modules/
+vendor/
+*.log
+*.sql
+
+# Local editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
+
+# project-continuity:start
+# Local drafts are never project history.
+.ai/*.draft.md
+# project-continuity:end
+
+# Test and tooling artifacts
+.phpunit.result.cache
+test-results/
