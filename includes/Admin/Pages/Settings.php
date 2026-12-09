@@ -2,8 +2,8 @@
 /**
  * SMCstylus DB Utils – Settings page and scheduled maintenance options.
  *
- * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
- * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @author    Mihai-Călin SIMION <smcstylus@gmail.com> | https://www.smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai-Călin SIMION
  * @license   GPL-2.0-or-later, see the LICENSE file
  * @link      https://github.com/smcstylus/wp-plugin-db-utils
  * @package   SMCStylusDBUtils
@@ -184,7 +184,7 @@ class Settings {
 							?>
 						</p>
 						<p><?php esc_html_e( 'This plugin helps you clean, optimize and maintain your WordPress database with ease.', 'smcstylus-db-utils' ); ?></p>
-						<a href="https://smcstylus.com" target="_blank" rel="noopener" class="btn btn-primary">
+						<a href="https://www.smcstylus.com" target="_blank" rel="noopener" class="btn btn-primary">
 							<?php esc_html_e( 'Visit Author Page', 'smcstylus-db-utils' ); ?>
 						</a>
 					</div>

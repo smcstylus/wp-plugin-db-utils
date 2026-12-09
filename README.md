@@ -152,4 +152,4 @@ Deactivating the plugin clears its scheduled event (saving the Settings screen a
 
 GPL-2.0-or-later. See [LICENSE](LICENSE), and [NOTICE](NOTICE) for the parts that come from others.
 
-© Mihai Calin Simion · [simion.mihai.calin@gmail.com](mailto:simion.mihai.calin@gmail.com) · [smcstylus.com](https://smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)
+© Mihai-Călin SIMION · smcstylus@gmail.com · [www.smcstylus.com](https://www.smcstylus.com) · [github.com/smcstylus](https://github.com/smcstylus)

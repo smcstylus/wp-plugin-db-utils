@@ -4,7 +4,7 @@ Tags: database, cleanup, optimize, backup, transients
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.3
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -39,6 +39,9 @@ Back up the database before you delete data.
 Nothing. Deleting it drops its log table (and the unused schedules table of old installs), removes its settings and clears its cron event.
 
 == Changelog ==
+
+= 1.2.2 =
+* Changed: author identity and contact details (name Mihai-Călin SIMION, smcstylus@gmail.com, www.smcstylus.com); single author. No change in behaviour.
 
 = 1.2.1 =
 * Licence changed from MIT to GPLv2 or later, the licence of WordPress. No change in behaviour.
